@@ -1,25 +1,4 @@
 [Jupyter Notebook Styling Notebooks.ipynb](https://github.com/user-attachments/files/24836161/Jupyter.Notebook.Styling.Notebooks.ipynb)
-{
- "cells": [
-  {
-   "cell_type": "markdown",
-   "id": "f5e41609",
-   "metadata": {
-    "slideshow": {
-     "slide_type": "slide"
-    }
-   },
-   "source": [
-    "# Jupyter Notebook Style `I`\n",
-    "\n",
-    "Today we are going to take a deep dive into **editing**.\n",
-    "\n",
-    "In this session our aims are:\n",
-    "1. Experience the joys of ....,\n",
-    "1. Try our hand at ....,\n",
-    "1. Use colours to  ...."
-   ]
-  },
   {
    "cell_type": "markdown",
    "id": "5797fd11",
